@@ -126,7 +126,7 @@ export function buildInitParams(upstreamParams, backendId, workspaceRoot) {
     }
     const out = {
         processId: src.processId ?? process.pid,
-        clientInfo: src.clientInfo ?? { name: "lsp-router", version: "0.1.1" },
+        clientInfo: src.clientInfo ?? { name: "lsp-router", version: "0.2.0" },
         locale: src.locale,
         rootUri: src.rootUri ?? pathToFileURL(workspaceRoot).toString(),
         capabilities: src.capabilities ?? {},

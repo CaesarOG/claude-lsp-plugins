@@ -1,4 +1,4 @@
-# lsp-router-claude-plugin
+# typescript-deno-lsp-plugin
 
 Path-based LSP routing wrapper for Claude Code. Dispatches each request to either `deno-lsp` or `typescript-language-server` based on the closest project marker file (`deno.json` vs `tsconfig.json`/`package.json`) found by walking upward from the file.
 
@@ -37,14 +37,14 @@ You need Node 20 or later, plus `deno` and `typescript-language-server` on your 
 Run these from the root of the project that mixes Deno and Node code:
 
 ```bash
-claude plugin marketplace add CaesarOG/lsp-router-claude-plugin
-claude plugin install lsp-router@lsp-router-local --scope project
+claude plugin marketplace add CaesarOG/typescript-deno-lsp-plugin
+claude plugin install typescript-deno-lsp-router@caesarog --scope project
 claude plugin disable typescript-lsp@claude-plugins-official --scope project
 ```
 
 The last line only applies if you have `typescript-lsp` installed. The router replaces both `typescript-lsp` and `deno-lsp` in this project, and Claude Code picks one server per file extension, so leave neither enabled beside it. You don't need the `deno-lsp` plugin at all, only the `deno` binary.
 
-The marketplace is named `lsp-router-local` because it began as a local folder.
+This plugin used to be `lsp-router@lsp-router-local`, from `CaesarOG/lsp-router-claude-plugin`. If you have that one, run `claude plugin marketplace remove lsp-router-local` first, which also uninstalls it. The config file, log folder and log lines still use the short name `lsp-router`.
 
 ## Develop
 

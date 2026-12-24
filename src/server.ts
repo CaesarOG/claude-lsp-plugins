@@ -244,7 +244,7 @@ upstreamConn.onRequest(async (method, params) => {
     if (result && typeof result === "object") {
       (result as Record<string, unknown>).serverInfo = {
         name: "lsp-router",
-        version: "0.1.1",
+        version: "0.2.0",
       };
     }
     return result;

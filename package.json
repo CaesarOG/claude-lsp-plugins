@@ -1,11 +1,11 @@
 {
-  "name": "lsp-router-claude-plugin",
-  "version": "0.1.1",
+  "name": "typescript-deno-lsp-plugin",
+  "version": "0.2.0",
   "description": "Routes LSP requests to deno-lsp or typescript-language-server based on file path. Workaround for Claude Code's extension-only routing.",
   "type": "module",
   "main": "dist/server.js",
   "bin": {
-    "lsp-router": "dist/server.js"
+    "typescript-deno-lsp-router": "dist/server.js"
   },
   "scripts": {
     "build": "tsc",

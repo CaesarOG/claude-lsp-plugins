@@ -1,6 +1,6 @@
 {
   "name": "dart-lsp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Dart Language Server integration for Claude Code (Flutter-friendly defaults)",
   "author": {
     "name": "Neeraj Ramachandran"

@@ -1,6 +1,6 @@
 {
   "name": "typescript-deno-lsp-router",
-  "version": "0.2.0",
+  "version": "1.0.0",
   "description": "Routes LSP requests to deno-lsp or typescript-language-server based on file path. Workaround for Claude Code's extension-only routing.",
   "type": "module",
   "main": "dist/server.js",

@@ -1,0 +1,16 @@
+{
+  "dart": {
+    "command": "dart",
+    "args": ["language-server", "--client-id=claude-code", "--client-version=0.1.0"],
+    "extensionToLanguage": {
+      ".dart": "dart"
+    },
+    "initializationOptions": {
+      "closingLabels": true,
+      "outline": true,
+      "flutterOutline": true,
+      "onlyAnalyzeProjectsWithOpenFiles": true,
+      "suggestFromUnimportedLibraries": false
+    }
+  }
+}

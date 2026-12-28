@@ -1,18 +1,36 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "caesarog",
-  "description": "Neeraj Ramachandran's Claude Code plugins",
+  "description": "Language server plugins for Claude Code",
   "owner": {
     "name": "Neeraj Ramachandran"
   },
   "plugins": [
     {
       "name": "typescript-deno-lsp-router",
-      "description": "Path-based LSP routing wrapper that dispatches requests to deno-lsp or typescript-language-server based on project markers (deno.json vs tsconfig.json).",
+      "description": "Routes each TypeScript or JavaScript file to the Deno or TypeScript language server, for repos that mix both.",
       "category": "development",
-      "source": "./",
+      "source": "./typescript-deno-lsp-plugin",
       "author": {
         "name": "Neeraj Ramachandran"
+      }
+    },
+    {
+      "name": "dart-lsp",
+      "description": "Dart language server, with Flutter-friendly defaults.",
+      "category": "development",
+      "source": "./dart-lsp-claude-plugin",
+      "author": {
+        "name": "Neeraj Ramachandran"
+      }
+    },
+    {
+      "name": "deno-lsp",
+      "description": "Deno language server, for projects that only use Deno. Originally by Wyatt Johnson.",
+      "category": "development",
+      "source": "./deno-lsp-claude-plugin",
+      "author": {
+        "name": "Wyatt Johnson"
       }
     }
   ]

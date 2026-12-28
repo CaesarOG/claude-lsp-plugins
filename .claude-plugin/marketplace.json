@@ -10,7 +10,7 @@
       "name": "typescript-deno-lsp-router",
       "description": "Routes each TypeScript or JavaScript file to the Deno or TypeScript language server, for repos that mix both.",
       "category": "development",
-      "source": "./typescript-deno-lsp-plugin",
+      "source": "./typescript-deno-lsp-router",
       "author": {
         "name": "Neeraj Ramachandran"
       }

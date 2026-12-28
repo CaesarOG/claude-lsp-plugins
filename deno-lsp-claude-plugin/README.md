@@ -57,7 +57,7 @@ LSP documentSymbol <file>
 
 ## Limitations
 
-**Repos that mix Deno and Node**: use [`typescript-deno-lsp-router`](../typescript-deno-lsp-plugin/README.md) instead of this plugin.
+**Repos that mix Deno and Node**: use [`typescript-deno-lsp-router`](../typescript-deno-lsp-router/README.md) instead of this plugin.
 
 **No automatic workspace detection**: Claude Code does not currently support `rootPatterns` for conditional LSP activation. This means:
 
